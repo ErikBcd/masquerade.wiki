@@ -2,7 +2,9 @@
 
 The server can be run using the default configuration, just rename the `default_server_config.toml` inside the config directory of the repo to `server_config.toml`. 
 The only thing that has to be changed is the `local_uplink_device_name`, which should be the name of your default outgoing IP interface.
-All parameters of the server can also be given as command line arguments and take precedence over the config file.
+All parameters of the server can also be given as command line arguments and take precedence over the config file. 
+The default config file also provides you with descriptions for all configuration parameters.
+
 You can build and run the server like this:
 
 ```
