@@ -29,7 +29,7 @@ Each client consists of one `client_handler` thread for QUIC handling and two th
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ErikBcd/masquerade/blob/stable/doc/wiki/server_full_dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/ErikBcd/masquerade/blob/stable/doc/wiki/server_full_light.svg">
-  <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://github.com/ErikBcd/masquerade/blob/stable/doc/wiki/server_full_light.svg">
+  <img alt="Server Overview" src="https://github.com/ErikBcd/masquerade/blob/stable/doc/wiki/server_full_dark.svg">
 </picture>
 
 The IP handler will be started as soon as the QUIC side has established the CONNECT-IP session. 
