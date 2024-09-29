@@ -6,6 +6,8 @@ This page contains an overview over how the CONNECT-IP client works. Everything 
 The client can be run using the default configuration, just rename the `default_client_config.toml` inside the config directory of the repo to `client_config.toml`. 
 The only thing that has to be changed is the `server_address`.
 All parameters of the client can also be given as command line arguments and take precedence over the config file.
+The default config file also provides you with descriptions for all configuration parameters.
+
 You can build and run the client like this:
 
 ```bash
