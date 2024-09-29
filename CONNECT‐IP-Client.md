@@ -1,6 +1,17 @@
 # CONNECT-IP Client
 This page contains an overview over how the CONNECT-IP client works. Everything is documented in code (you can use the [Rust Docs](https://github.com/ErikBcd/masquerade/tree/stable/doc/rust_docs) as well), so this is somewhat more high level.
 
+# Running
+
+The client can be run using the default configuration, just rename the `default_client_config.toml` inside the config directory of the repo to `client_config.toml`. 
+The only thing that has to be changed is the `server_address`.
+All parameters of the client can also be given as command line arguments and take precedence over the config file.
+You can build and run the client like this:
+
+```bash
+cargo build --release && sudo ./target/release/connect_ip_client  --server_address 192.168.0.71:4433 
+```
+
 # Client Architecture
 
 To run the client, create a `ClientConfig` and a `ConnectIPClient`, then use the `run()` function of the client:
