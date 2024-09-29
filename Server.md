@@ -50,22 +50,4 @@ Clients can send IP requests as `IpRegisterRequest` structs to the `client_regis
   <img alt="IP Registration flow" src="https://github.com/ErikBcd/masquerade/blob/stable/doc/wiki/ip_registration_dark.svg">
 </picture>
 
-### CLIENT_HELLO
-
-In addition to the capsules defined in [RFC 9484](https://www.rfc-editor.org/rfc/rfc9484.html#name-capsules), we also define a new capsule type, the CLIENT_HELLO capsule.
-Its main use is for clients to identify themselves to the server. That way, client and server can persist connection information (currently only the reserved client IP).
-```
-CLIENT_HELLO Capsule {
-  Type (i) = 0x04,
-  Length (i),
-  id_length (u8),
-  id ([u8]),
-}
-```
-
-The basic way to use this capsule is shown here:
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ErikBcd/masquerade/blob/stable/doc/wiki/client_hello_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ErikBcd/masquerade/blob/stable/doc/wiki/client_hello_light.svg">
-  <img alt="IP Registration flow" src="https://github.com/ErikBcd/masquerade/blob/stable/doc/wiki/client_hello_dark.svg">
-</picture>
+Clients can ask for static addresses by using the CLIENT_HELLO capsule, documented in [the capsule page](https://github.com/ErikBcd/masquerade/wiki/Capsule-Handling).
